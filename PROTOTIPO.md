@@ -1,4 +1,4 @@
-# Protótipo — Projeto 2
+﻿# Protótipo — Projeto 2
 
 Autor: William Pereira de Almeida
 
@@ -18,7 +18,7 @@ Um sistema para organizar treinos físicos que permite cadastrar usuários e os 
 | 3 | Tabela de treinos sem a classe `table`, visualmente diferente da de usuários | 4 — Consistência e padrões | 1 | Mesmo padrão de tabela em todas as listas |
 
 ## Wireframe e componentes
-![Wireframe no papel](docs/s7/wireframe.jpg)
+![Wireframe digital](docs/s7/wireframe.jpg)
 
 - Componentes: Cabecalho, Aviso, FormUsuario, ListaUsuarios, ItemUsuario
 - Estado e onde ele mora: a lista de usuários e o aviso moram no App; o texto dos campos mora no FormUsuario
